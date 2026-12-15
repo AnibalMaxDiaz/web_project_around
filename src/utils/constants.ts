@@ -1,4 +1,4 @@
-import type { FormValidatorConfig } from "../FormValidator.js";
+import type { FormValidatorConfig } from "../components/FormValidator.js";
 
 export const defaultFormConfig: FormValidatorConfig = {
   inputSelector: ".popup__input",

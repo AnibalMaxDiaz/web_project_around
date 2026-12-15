@@ -1,5 +1,5 @@
 import { Popup } from "./Popup.js";
-import type { FormValues } from "./types.js";
+import type { FormValues } from "../types.js";
 
 export type FormSubmitCallback = (values: FormValues) => void;
 

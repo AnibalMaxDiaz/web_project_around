@@ -1,4 +1,4 @@
-import type { UserData } from "./types.js";
+import type { UserData } from "../types.js";
 
 export interface UserInfoSelectors {
   nameSelector: string;
