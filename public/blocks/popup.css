@@ -130,6 +130,7 @@
 .popup__content_content_image {
   max-width: 75vw;
   max-height: 75vh;
+  min-height: 0;
   height: auto;
   width: auto;
   display: flex;
@@ -139,8 +140,12 @@
 }
 
 .popup__image {
-  max-width: 100%;
-  object-fit: cover;
+  display: block;
+  max-width: 75vw;
+  max-height: 75vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
 }
 
 .popup__caption {
