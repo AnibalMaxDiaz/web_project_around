@@ -18,7 +18,14 @@
       </header>
       <main class="content">
         <section class="profile page__section">
-          <img class="profile__image" src="./images/avatar.jpg" alt="Avatar" />
+          <div class="profile__avatar-container">
+            <img class="profile__image" src="./images/avatar.jpg" alt="Avatar" />
+            <button
+              aria-label="Cambiar foto de perfil"
+              class="profile__avatar-edit-button"
+              type="button"
+            ></button>
+          </div>
           <div class="profile__info">
             <h1 class="profile__title">Jacques Cousteau</h1>
             <button
@@ -90,18 +97,18 @@
             </label>
             <label class="popup__field">
               <input
-                aria-describedby="profile-description-error"
+                aria-describedby="profile-about-error"
                 aria-label="Acerca de mí"
-                class="popup__input popup__input_type_description"
-                id="profile-description"
+                class="popup__input popup__input_type_about"
+                id="profile-about"
                 maxlength="200"
                 minlength="2"
-                name="description"
+                name="about"
                 placeholder="Acerca de mí"
                 required
                 type="text"
               />
-              <span class="popup__error" id="profile-description-error"></span>
+              <span class="popup__error" id="profile-about-error"></span>
             </label>
             <button class="button popup__button" type="submit">Guardar</button>
           </form>
@@ -157,6 +164,43 @@
           ></button>
           <img alt="" class="popup__image" src="#" />
           <p class="popup__caption"></p>
+        </div>
+      </div>
+      <div class="popup" id="avatar-popup">
+        <div class="popup__content">
+          <button
+            aria-label="Cerrar ventana emergente"
+            class="popup__close"
+            type="button"
+          ></button>
+          <h3 class="popup__title">Cambiar foto de perfil</h3>
+          <form class="popup__form" id="avatar-form" novalidate>
+            <label class="popup__field">
+              <input
+                aria-describedby="avatar-error"
+                aria-label="Enlace a la foto de perfil"
+                class="popup__input popup__input_type_avatar"
+                id="avatar"
+                name="avatar"
+                placeholder="Enlace a la foto"
+                required
+                type="url"
+              />
+              <span class="popup__error" id="avatar-error"></span>
+            </label>
+            <button class="button popup__button" type="submit">Guardar</button>
+          </form>
+        </div>
+      </div>
+      <div class="popup" id="delete-confirmation-popup">
+        <div class="popup__content">
+          <button
+            aria-label="Cerrar ventana emergente"
+            class="popup__close"
+            type="button"
+          ></button>
+          <h3 class="popup__title">¿Estás seguro?</h3>
+          <button class="button popup__button" type="button">Sí</button>
         </div>
       </div>
     </div>

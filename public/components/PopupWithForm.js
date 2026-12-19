@@ -6,8 +6,14 @@ export class PopupWithForm extends Popup {
         if (!form) {
             throw new Error("La ventana emergente no contiene un formulario.");
         }
+        const submitButton = form.querySelector(".popup__button");
+        if (!submitButton) {
+            throw new Error("El formulario no contiene un botón de envío.");
+        }
         this.form = form;
         this.submitCallback = submitCallback;
+        this.submitButton = submitButton;
+        this.originalButtonText = submitButton.textContent ?? "";
     }
     getInputValues() {
         const inputValues = {};
@@ -24,9 +30,24 @@ export class PopupWithForm extends Popup {
             if (!this.form.checkValidity()) {
                 return;
             }
-            this.submitCallback(this.getInputValues());
-            this.close();
+            void this.submitForm();
         });
+    }
+    async submitForm() {
+        this.submitButton.disabled = true;
+        this.submitButton.textContent = "Guardando...";
+        try {
+            await this.submitCallback(this.getInputValues());
+            this.close();
+        }
+        catch (error) {
+            console.error("No se pudo guardar el formulario:", error);
+        }
+        finally {
+            this.submitButton.textContent = this.originalButtonText;
+            this.submitButton.disabled = !this.form.checkValidity();
+            this.submitButton.classList.toggle("popup__button_disabled", this.submitButton.disabled);
+        }
     }
     close() {
         this.form.reset();
