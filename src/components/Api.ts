@@ -5,7 +5,7 @@ import type {
   CardFormData,
   UserData,
   UserFormData,
-} from "../types.js";
+} from "../types";
 
 export class Api {
   private baseUrl: string;

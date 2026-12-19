@@ -1,5 +1,5 @@
 import { Popup } from "./Popup.js";
-import type { CardData } from "../types.js";
+import type { CardData } from "../types";
 
 export class PopupWithImage extends Popup<[CardData]> {
   private readonly popupImage: HTMLImageElement;
