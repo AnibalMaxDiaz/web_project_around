@@ -6,7 +6,7 @@ import { Section } from "./components/Section.js";
 import { UserInfo } from "./components/UserInfo.js";
 import { defaultFormConfig } from "./utils/constants.js";
 import type { CardData, UserData } from "./types.js";
-
+import { Api } from "./components/Api.js";
 const initialCards: CardData[] = [
   {
     name: "Valle de Yosemite",
@@ -122,3 +122,16 @@ addCardButton.addEventListener("click", () => {
   addCardValidator.resetValidation();
   addCardPopup.open();
 });
+
+const api = new Api({
+  baseUrl: "https://around-api.es.tripleten-services.com/v1",
+  headers: {
+    authorization: "41543d74-a850-4de3-b48a-7b2fab1c64fc",
+    "Content-Type": "application/json",
+  }
+
+  
+});
+
+console.log(api.getUserInfo());
+
