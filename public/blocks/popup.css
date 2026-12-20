@@ -27,7 +27,7 @@
 }
 
 .popup__button:hover {
-  background: rgba(0, 0, 0, 0.8);
+  background: #000;
   cursor: pointer;
 }
 
@@ -58,6 +58,31 @@
   position: relative;
   box-sizing: border-box;
   padding: 34px 36px;
+}
+
+#delete-confirmation-popup .popup__content {
+  width: 430px;
+  max-width: calc(100% - 38px);
+  height: 181px;
+  min-height: 181px;
+}
+
+#delete-confirmation-popup .popup__button {
+  margin-top: 33px;
+}
+
+#avatar-popup .popup__content {
+  width: 430px;
+  max-width: calc(100% - 38px);
+  height: 272px;
+  min-height: 272px;
+  border: 1px solid #000;
+}
+
+#avatar-popup .popup__button {
+  background: #000;
+  color: #fff;
+  border: 0;
 }
 
 .popup__form {
@@ -106,13 +131,13 @@
 }
 
 .popup__button_disabled {
-  background: #fff;
-  border: 1px solid #c4c4c4;
-  color: #c4c4c4;
+  background: #000;
+  border: 0;
+  color: #fff;
 }
 
 .popup__button_disabled:hover {
-  background: #fff;
+  background: #000;
   cursor: default;
 }
 
