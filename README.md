@@ -1,6 +1,6 @@
 # Alrededor de los EE.UU.
 
-Aplicación interactiva para explorar lugares de Estados Unidos. Presenta tarjetas de destinos y permite editar la información del perfil, agregar lugares, marcar favoritos, eliminar tarjetas y ampliar sus imágenes.
+Aplicación interactiva para explorar lugares de Estados Unidos. Carga desde la API la información del perfil y las tarjetas, y permite editar el perfil y su foto, agregar lugares, marcar favoritos, eliminar tarjetas con confirmación y ampliar sus imágenes.
 
 ## Tecnologías y técnicas
 
@@ -8,13 +8,14 @@ Aplicación interactiva para explorar lugares de Estados Unidos. Presenta tarjet
 - CSS3 adaptable, organizado en bloques BEM.
 - TypeScript con modo estricto.
 - Programación orientada a objetos: clases reutilizables para tarjetas, secciones, validación, información de usuario y ventanas emergentes.
+- Solicitudes REST a la API para cargar y actualizar el perfil y las tarjetas.
 - Manipulación segura del DOM con `textContent` y gestión de eventos.
 
 
 ## Enlaces del proyecto
 
-- [Ver el proyecto publicado en GitHub Pages](https://anibalmaxdiaz.github.io/web_project_around_es/)
-- [Ver el repositorio en GitHub](https://github.com/AnibalMaxDiaz/web_project_around_es)
+- [Ver el proyecto publicado en GitHub Pages](https://anibalmaxdiaz.github.io/web_project_around/public/)
+- [Ver el repositorio en GitHub](https://anibalmaxdiaz.github.io/web_project_around/public/)
 
 ## Desarrollo
 
