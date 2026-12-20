@@ -15,7 +15,7 @@ Aplicación interactiva para explorar lugares de Estados Unidos. Carga desde la 
 ## Enlaces del proyecto
 
 - [Ver el proyecto publicado en GitHub Pages](https://anibalmaxdiaz.github.io/web_project_around/public/)
-- [Ver el repositorio en GitHub](https://anibalmaxdiaz.github.io/web_project_around/public/)
+- [Ver el repositorio en GitHub](https://github.com/AnibalMaxDiaz/web_project_around)
 
 ## Desarrollo
 
